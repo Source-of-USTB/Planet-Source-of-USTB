@@ -1,5 +1,31 @@
 [
   {
+    "id": "c911653156632e40",
+    "title": "My First Post",
+    "link": "https://radiqalo.github.io/blog/first-post",
+    "description": "This is my first post.",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "dateKey": "2026-11-30",
+    "monthKey": "2026-11",
+    "yearKey": "2026",
+    "authorId": "radiqal",
+    "authorName": "Radiqal",
+    "sourceFeed": "https://radiqalo.github.io/rss.xml"
+  },
+  {
+    "id": "d53d74ae88ec8e95",
+    "title": "Verilog is Too Hard to Write!",
+    "link": "https://revlogi.github.io/posts/verilog-is-too-hard-to-write/",
+    "description": "Using a 4-stage pipelined adder to compare Verilog and Chisel from a PL perspective",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "dateKey": "2026-11-28",
+    "monthKey": "2026-11",
+    "yearKey": "2026",
+    "authorId": "revlogi",
+    "authorName": "RevLogi",
+    "sourceFeed": "https://revlogi.github.io/rss.xml"
+  },
+  {
     "id": "4b975d5ececf630a",
     "title": "git命令总结",
     "link": "https://blog.sadpotato.de5.net/posts/git%E5%91%BD%E4%BB%A4%E6%80%BB%E7%BB%93/",
