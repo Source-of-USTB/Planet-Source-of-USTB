@@ -1,5 +1,31 @@
 [
   {
+    "id": "4b975d5ececf630a",
+    "title": "git命令总结",
+    "link": "https://blog.sadpotato.de5.net/posts/git%E5%91%BD%E4%BB%A4%E6%80%BB%E7%BB%93/",
+    "description": "git命令总结",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "dateKey": "2026-11-25",
+    "monthKey": "2026-11",
+    "yearKey": "2026",
+    "authorId": "sadpotato",
+    "authorName": "sadpotato",
+    "sourceFeed": "https://blog.sadpotato.de5.net/rss.xml"
+  },
+  {
+    "id": "dbe5e51f156e68fb",
+    "title": "RAX3000M eMMC 刷机 OpenWrt 记录",
+    "link": "https://blog.wdlin.com/posts/rax3000m/",
+    "description": "从网络小白到网络小白",
+    "publishedAt": "2026-11-23T10:09:00.000Z",
+    "dateKey": "2026-11-23",
+    "monthKey": "2026-11",
+    "yearKey": "2026",
+    "authorId": "wdlin",
+    "authorName": "wdlin",
+    "sourceFeed": "https://blog.wdlin.com/rss.xml"
+  },
+  {
     "id": "49463888237cd51f",
     "title": "Matrix Similarity Concept Map",
     "link": "https://revlogi.github.io/posts/matrix-similarity-map/",
