@@ -2,12 +2,21 @@
   "_statusValues": "to_remove | alive | pending",
   "candidates": [
     {
-      "id": "f0bcb18287c50902",
-      "link": "https://siriuns.netlify.app/posts/2026-7-24--multi-github/",
-      "title": "如何在一台电脑上配置使用多个github账号以及ssh密钥",
-      "checkedAt": "2026-11-01T23:43:22.848Z",
-      "checkResult": "timeout",
-      "errorMessage": "request timeout",
+      "id": "0770acf9a2b1f956",
+      "link": "https://revlogi.github.io/posts/y-combinator/",
+      "title": "Recursion without names",
+      "checkedAt": "2026-12-02T16:18:10.843Z",
+      "checkResult": "http_error",
+      "statusCode": 404,
+      "status": "pending"
+    },
+    {
+      "id": "a53d17ac81ab5427",
+      "link": "https://revlogi.github.io/posts/sylvester-rank-inequality-prood/",
+      "title": "Proof of Sylvester's Rank Inequality",
+      "checkedAt": "2026-12-02T16:18:10.843Z",
+      "checkResult": "http_error",
+      "statusCode": 404,
       "status": "pending"
     }
   ]
