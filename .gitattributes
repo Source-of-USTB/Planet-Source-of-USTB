@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.jpg binary
+*.png binary
+
+package-lock.json -diff
+src/data/generated/** linguist-generated=true
