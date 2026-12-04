@@ -88,5 +88,13 @@ export const members: Member[] = [
 		feed: "https://blog.sadpotato.de5.net/rss.xml",
 		avatar: "sadpotato.jpg",
 		description: "to be continued...",
+	},
+	{
+		id: "radiqal",
+		name: "Radiqal",
+		site: "https://radiqalo.github.io",
+		feed: "https://radiqalo.github.io/rss.xml",
+		avatar: "radiqal.jpg",
+		description: "watching for file changes...",
 	}
 ];
