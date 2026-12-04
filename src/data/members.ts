@@ -89,12 +89,12 @@ export const members: Member[] = [
 		avatar: "sadpotato.jpg",
 		description: "to be continued...",
 	},
-    {
-        id: "radiqal",
+	{
+		id: "radiqal",
 		name: "Radiqal",
 		site: "https://radiqalo.github.io",
 		feed: "https://radiqalo.github.io/rss.xml",
 		avatar: "radiqal.jpg",
 		description: "watching for file changes...",
-    }
+	}
 ];
