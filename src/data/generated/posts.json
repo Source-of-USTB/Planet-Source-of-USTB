@@ -1,5 +1,18 @@
 [
   {
+    "id": "0da74f0c40ebe01b",
+    "title": "花如幻想一般、梦如繁星一般",
+    "link": "https://blog.wdlin.com/posts/astr/",
+    "description": "",
+    "publishedAt": "2026-12-12T00:42:00.000Z",
+    "dateKey": "2026-12-12",
+    "monthKey": "2026-12",
+    "yearKey": "2026",
+    "authorId": "wdlin",
+    "authorName": "wdlin",
+    "sourceFeed": "https://blog.wdlin.com/rss.xml"
+  },
+  {
     "id": "294013e943c97fc9",
     "title": "My Archlinux :我的linux桌面",
     "link": "https://level0-jj.github.io/2026/12/04/linux-hyprland/",
